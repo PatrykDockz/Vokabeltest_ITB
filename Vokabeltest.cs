@@ -9,8 +9,11 @@ namespace Vokabeltest
 		private readonly Dictionary<string, string> deutschEnglisch;
 		private readonly Dictionary<string, string> deutschSpanisch;
 		private readonly Random random;
+        
+        System.IO.File.ReadAllLines("Vokabeln.txt");
+        dateiPfad = "Vokabeln.txt";
 
-		public Vokabel(string dateiPfad)
+        public Vokabel(string dateiPfad)
 		{
 			deutschEnglisch = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 			deutschSpanisch = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
