@@ -10,7 +10,7 @@ namespace Vokabeltest
 		private readonly Dictionary<string, string> deutschSpanisch;
 		private readonly Random random;
         
-        System.IO.File.ReadAllLines("Vokabeln.txt");
+        System.IO.File.ReadAllLines("H:\\Vokabeln.txt");
         dateiPfad = "Vokabeln.txt";
 
         public Vokabel(string dateiPfad)
