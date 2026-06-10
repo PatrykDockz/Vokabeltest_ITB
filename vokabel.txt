@@ -1,0 +1,12 @@
+Hund;dog;perro
+Katze;cat;gato
+Maus;mouse;raton
+Schule;school;colegio
+Auto;car;coche
+Haus;house;casa
+Baum;tree;arbol
+Tisch;table;mesa
+Stuhl;chair;silla
+Buch;book;libro
+Brot;bread;pan
+
